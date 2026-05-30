@@ -1,0 +1,8 @@
+[flake8]
+exclude = 
+    migrations,
+    settings,
+    venv,
+    __pycache__,
+    *.pyc
+max-line-length = 100
